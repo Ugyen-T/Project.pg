@@ -52,6 +52,10 @@ button {
   justify-content: center;
   color: white;
 }
+.placeholder img {
+  height: 200px;
+  width: 350px;
+}
 
 .top-info-text {
   display: flex;
@@ -66,7 +70,21 @@ button {
   justify-content: center;
   flex-direction: row;
   gap: 20px;
+  text-align: center;
 }
+.overallpictures img {
+   width: 220px; 
+  height: 200px;
+}
+
+.middlesection {
+    background-color: #184192;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
 ul {
   list-style-type: none;
 }
